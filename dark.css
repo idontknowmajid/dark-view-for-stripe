@@ -1,0 +1,12 @@
+/* Dark theme for the Stripe dashboard. Active only while <html data-tv-theme="dark">.
+   Inverts lightness and rotates hue back, so greens stay green and reds stay red. */
+:root[data-tv-theme="dark"] {
+  background-color: #fff !important; /* inverted to dark gray */
+  filter: invert(0.87) hue-rotate(180deg) !important;
+  transition: none !important;
+}
+/* Invert photos, logos and video a second time so they look normal. */
+:root[data-tv-theme="dark"] :is(img, video, svg image) {
+  filter: invert(1) hue-rotate(180deg) !important;
+  transition: none !important;
+}
