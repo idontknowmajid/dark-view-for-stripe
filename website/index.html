@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark View for Stripe Dashboard: a dark mode Chrome extension</title>
+<meta name="description" content="A small, free Chrome extension that gives the Stripe dashboard a dark look. One click to switch, no tracking. Unofficial.">
+<link rel="canonical" href="https://dark-view-for-stripe.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dark View for Stripe Dashboard: a dark mode Chrome extension">
+<meta property="og:description" content="A small, free Chrome extension that gives the Stripe dashboard a dark look. One click to switch, no tracking. Unofficial.">
+<meta property="og:url" content="https://dark-view-for-stripe.pages.dev/">
+<meta property="og:image" content="https://dark-view-for-stripe.pages.dev/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dark.css">
+<script>document.documentElement.dataset.tvTheme = 'dark';</script>
+</head>
+<body>
+<header class="bar"><span class="name">Dark View for Stripe Dashboard</span><a href="https://github.com/idontknowmajid/dark-view-for-stripe">GitHub</a></header>
+<main>
+  <section class="intro">
+    <h1>Stripe has a bright dashboard. This gives it a dark one.</h1>
+    <p class="lead">A small, free Chrome extension with one job. Try it now: the switch below uses the extension's own style on this whole page.</p>
+    <p class="actions">
+      <button class="switch" id="switch" type="button" role="switch" aria-checked="true"><span class="track"><span></span></span><span id="label">Dark view is on</span></button>
+      <span class="keys">or press <kbd id="alt">Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd></span>
+    </p>
+  </section>
+
+  <section class="demo" aria-label="Sample payments page with made-up data">
+    <nav aria-hidden="true"><b>Sample Store</b><span>Home</span><span class="here">Payments</span><span>Balances</span><span>Customers</span><span>Products</span><span>Reports</span></nav>
+    <div class="page">
+      <h2>Payments</h2>
+      <div class="tiles"><p>Gross volume<b>$12,480.00</b></p><p>Successful<b>184</b></p><p>Refunded<b>$210.00</b></p></div>
+      <table>
+        <thead><tr><th>Amount</th><th>Status</th><th class="who">Customer</th><th>Date</th></tr></thead>
+        <tbody>
+          <tr><td>$120.00</td><td><i class="ok">Succeeded</i></td><td class="who">customer-01@example.com</td><td>Dec 12</td></tr>
+          <tr><td>$48.00</td><td><i class="ok">Succeeded</i></td><td class="who">customer-02@example.com</td><td>Dec 12</td></tr>
+          <tr><td>$75.00</td><td><i class="bad">Failed</i></td><td class="who">customer-03@example.com</td><td>Dec 11</td></tr>
+          <tr><td>$210.00</td><td><i class="back">Refunded</i></td><td class="who">customer-04@example.com</td><td>Dec 11</td></tr>
+          <tr><td>$32.00</td><td><i class="ok">Succeeded</i></td><td class="who">customer-05@example.com</td><td>Dec 10</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <p class="note">A sample page with made-up data, not Stripe's real dashboard.</p>
+
+  <section>
+    <h2>What it does</h2>
+    <ul class="plain">
+      <li><b>Greens stay green and reds stay red.</b> Only light and dark are swapped, so payment statuses still read at a glance.</li>
+      <li><b>Dark from the first moment.</b> The style is applied as the page starts to load.</li>
+      <li><b>It remembers.</b> Choose light or dark once and your dashboard opens that way next time.</li>
+      <li><b>It leaves your data alone.</b> It runs only on dashboard.stripe.com, changes only how the page looks, and collects and sends nothing.</li>
+    </ul>
+  </section>
+
+  <section id="install">
+    <h2>Install it in Chrome</h2>
+    <p>It isn't in the Chrome Web Store, so you add it by hand. It takes about a minute.</p>
+    <ol>
+      <li><a href="https://github.com/idontknowmajid/dark-view-for-stripe/archive/refs/heads/main.zip">Download the ZIP</a> and unzip it. Keep the folder, because Chrome loads the extension from there.</li>
+      <li>Type <code>chrome://extensions</code> in the address bar and turn on <b>Developer mode</b>.</li>
+      <li>Click <b>Load unpacked</b> and choose the unzipped folder.</li>
+      <li>Open or refresh your Stripe dashboard. Click the extension's icon whenever you want to switch.</li>
+    </ol>
+    <p>The whole extension is a few dozen lines, so you can <a href="https://github.com/idontknowmajid/dark-view-for-stripe">read all of it</a> before installing.</p>
+  </section>
+
+  <section class="maker">
+    <h2>Built by Mohd Majid</h2>
+    <p>I build small, useful tools and websites like this one. If a tool you use every day has something you wish you could fix, tell me about it.</p>
+    <p class="actions"><a class="button" href="mailto:majid96964@gmail.com?subject=Project%20enquiry">Email me</a> <a href="https://github.com/idontknowmajid">See my other projects</a></p>
+    <p class="note">majid96964@gmail.com</p>
+  </section>
+</main>
+<footer>Independent and unofficial. Not made by, affiliated with or endorsed by Stripe. Stripe is a trademark of its owner.</footer>
+<script src="app.js"></script>
+</body>
+</html>
