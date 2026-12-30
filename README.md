@@ -2,6 +2,8 @@
 
 A small Chrome extension that gives the Stripe dashboard a dark look. One click to switch, no tracking.
 
+**Try the effect: [dark-view-for-stripe.pages.dev](https://dark-view-for-stripe.pages.dev)**
+
 ![Dark View on a sample page](store/screenshot-1-dark.png)
 
 *Sample page with made-up data, not a real Stripe account.*
